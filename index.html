@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --main-color: #F1EFE6;
+            --red-color: #EB3213;
+            --pink-color: #F19FE9;
+            --black-color: #102F2A;
+            --blue-color: #009CC9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--main-color);
+        }
+
+        @keyframes bg_color {
+            from {
+                background-color: var(--red-color);
+            }
+
+            to {
+                background-color: var(--pink-color);
+            }
+        }
+
+        @keyframes size_tipo {
+            from {
+                font-size: 1em;
+            }
+
+            to {
+                font-size: 6em;
+            }
+        }
+
+        .container {
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(5, 3fr);
+            grid-template-rows: repeat(6, 1fr);
+            height: 100vh;
+            width: 100vh;
+            background-color: var(--main-color);
+        }
+
+        .elipse1 {
+            animation-name: bg_color;
+            animation-duration: 5s;
+            grid-column: 3/4;
+            grid-row: 1/2;
+            margin: 10px;
+            background-color: var(--red-color);
+            border-radius: 50%;
+            aspect-ratio: 1/1;
+        }
+
+        .text p:hover {
+            padding: 20px;
+            grid-area: 2/2/3/5;
+        }
+
+        .line1 {
+            width: 33%;
+            grid-area: 3/2/4/3;
+            background-color: var(--red-color);
+        }
+
+        .elipse2 {
+            grid-area: 4/2/5/3;
+            margin: 10px;
+            background-color: var(--pink-color);
+            border-radius: 50%;
+            aspect-ratio: 1/1;
+        }
+
+        .line2 {
+            width: 33%;
+            grid-area: 3/4/4/5;
+            background-color: var(--pink-color);
+        }
+
+        .elipse3 {
+            grid-area: 4/4/5/5;
+            margin: 10px;
+            background-color: var(--red-color);
+            border-radius: 50%;
+            aspect-ratio: 1/1;
+        }
+
+        .lines-block {
+            justify-content: space-between;
+        }
+
+        .lines3 {
+            background-color: var(--blue-color);
+            grid-area: 5/1/7/2;
+        }
+
+        .lines4 {
+            background-color: var(--pink-color);
+            grid-area: 5/3/7/4;
+        }
+
+        .lines5 {
+            background-color: var(--black-color);
+            grid-area: 5/5/7/7;
+        }
+
+        #rect_move {
+            z-index: 5;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100px;
+            height: 100px;
+            background-color: var(--red-color);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="rect_move"></div>
+    <div class="container">
+        <div class="elipse1"></div>
+        <div class="text">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vitae ipsa repellendus sint quas illum
+                aspernatur pariatur, cupiditate deserunt sapiente qui. A vitae omnis harum voluptatem ipsum quos
+                architecto sit pariatur.</p>
+        </div>
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="elipse2"></div>
+        <div class="elipse3"></div>
+        <div class="lines3"></div>
+        <div class="lines4"></div>
+        <div class="lines5"></div>
+</body>
+
+</html>
